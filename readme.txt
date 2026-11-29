@@ -25,6 +25,13 @@ BlueFairy API Gateway sits in front of the WordPress REST API and does three thi
 
 **Add API Gateway Pro** for purges narrowed to the tags a change touches; rate limits per user and per API key with penalty blocks; DDoS auto-block with a blocked-IPs panel; automatic webhook retries with back-off and failure alerts by email; Salesforce, HubSpot and Mailchimp presets; a verified incoming-webhook endpoint (HubSpot signed; Salesforce and Mailchimp shared secret); a webhook REST API; API keys with scopes; and WPGraphQL query caching. Pro installs alongside this plugin rather than replacing it.
 
+= Documentation and testing =
+
+* [BlueFairy API Gateway 1.0.4 features guide (PDF)](https://wordpress.bluefairydevelopment.com/wp-content/uploads/plugins/ApiGatewayFeaturesGuide-1.0.4.pdf)
+* [BlueFairy API Gateway 1.0.4 test report](https://wordpress.bluefairydevelopment.com/bluefairy-api-gateway-test-1-0-4-2026-10-29/)
+
+Tested with WordPress 7.1 on 2026-10-29: run end to end in a real browser on a clean WordPress 7.1 site with WooCommerce, Plugin Check and the Twenty Twenty-Five theme.
+
 == Installation ==
 
 1. Upload the `bluefairy-api-gateway` folder to `/wp-content/plugins/`, or install the zip from **Plugins → Add New → Upload Plugin**.
