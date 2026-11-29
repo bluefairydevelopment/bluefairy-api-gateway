@@ -30,7 +30,7 @@ BlueFairy API Gateway sits in front of the WordPress REST API and does three thi
 * [BlueFairy API Gateway 1.0.4 features guide (PDF)](https://wordpress.bluefairydevelopment.com/wp-content/uploads/plugins/ApiGatewayFeaturesGuide-1.0.4.pdf)
 * [BlueFairy API Gateway 1.0.4 test report](https://wordpress.bluefairydevelopment.com/bluefairy-api-gateway-test-1-0-4-2026-10-29/)
 
-Tested with WordPress 7.1 and WooCommerce on 2026-10-29: installed alone on a clean site with no other plugins, then run end to end in a real browser.
+Tested with WordPress 7.1 on 2026-10-29: run end to end in a real browser on a clean WordPress 7.1 site with WooCommerce, Plugin Check and the Twenty Twenty-Five theme.
 
 == Installation ==
 
